@@ -1,0 +1,7 @@
+{
+  "name": "Waffee Street - Artisanal Waffles & Organic Coffee",
+  "description": "A vibrant, visually stunning website for Waffee Street, Sharjah's premier destination for Belgian waffles, specialty organic coffee, and Instagram-worthy desserts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
